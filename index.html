@@ -1,0 +1,222 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Moment of USSS</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="header">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">❤</div>
+        <div>
+          <div class="title">Memories of Us</div>
+          <div class="subtitle">Semua Moment Kita Bersama Sayanggg</div>
+        </div>
+      </div>
+
+      <div style="display:flex;align-items:center;gap:8px">
+        <!-- audio toggle button -->
+        <button id="audioToggle" title="Audio on/off" aria-pressed="false">🔊</button>
+      </div>
+    </header>
+
+    <!-- LOCK overlay (ditampilkan sampai user unlock) -->
+    <div id="lock" class="lock-overlay" role="dialog" aria-modal="true">
+      <div class="lock-card">
+        <h2>Sayanggg Aku Gaaa?</h2>
+        <p>Ketik jawabannya atau klik tombol. Jawaban yg aku terima cuma: <strong>iyaaa sayanggg</strong></p>
+        <div class="answer-row">
+          <input id="lockInput" placeholder="jawaban..." aria-label="Masukkan jawaban">
+          <button id="lockSend">KIRIM</button>
+        </div>
+        <div class="quick-answers">
+          <button id="lockYes" class="btn-q btn-yes">Iyaaa sayanggg</button>
+          <button id="lockNo" class="btn-q btn-no">nda</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- HERO carousel -->
+    <section class="hero" id="hero" aria-label="Galeri utama">
+      <div class="hero-inner" id="heroInner">
+        <div class="slide"><img src="foto/preview1.jpg" alt="First Date"><div class="cap">First Date</div></div>
+        <div class="slide"><img src="foto/preview2.jpg" alt="Photobooth Pertama"><div class="cap">Photobooth Pertama</div></div>
+        <div class="slide"><img src="foto/preview3.jpg" alt="Perjuangan Nyari Tempat"><div class="cap">Perjuangan Nyari Tempat</div></div>
+        <div class="slide"><img src="foto/preview4.jpg" alt="Couple Pertama"><div class="cap">Couple Pertama</div></div>
+      </div>
+      <div class="controls"><button id="prevHero" aria-label="Sebelumnya">◀</button><button id="nextHero" aria-label="Berikutnya">▶</button></div>
+      <div class="dotbar" id="dotbar" aria-hidden="false"></div>
+    </section>
+
+    <!-- MOSAIC preview -->
+    <section class="mosaic" id="mosaic" aria-label="Preview foto">
+      <div class="m-item span4" data-full="foto/prw1.jpg"><img src="foto/prw1.jpg" alt="Beautiful with the flower"><div class="caption-badge">Beatiful with the flower</div></div>
+      <div class="m-item span4" data-full="foto/prw5.jpg"><img src="foto/prw5.jpg" alt="Stupid Face"><div class="caption-badge">Stupid Face</div></div>
+      <div class="m-item span4" data-full="foto/prw4.jpg"><img src="foto/prw4.jpg" alt="Urr Smilee"><div class="caption-badge">Urr Smilee</div></div>
+      <div class="m-item span4" data-full="foto/prw6.jpg"><img src="foto/prw6.jpg" alt="Pic From My angel"><div class="caption-badge">Pic From My angel</div></div>
+      <div class="m-item span4" data-full="foto/prw2.jpg"><img src="foto/prw2.jpg" alt="Thatt Smilee"><div class="caption-badge">Thatt Smilee</div></div>
+      <div class="m-item span4" data-full="foto/prw3.jpg"><img src="foto/prw3.jpg" alt="Izin"><div class="caption-badge">Izin</div></div>
+    </section>
+
+<!-- VIDEOS GRID -->
+<section class="videos-grid" aria-label="Video galeri">
+  <h3 style="color:var(--accent);margin:18px 0 8px 0">Video Kitaaa</h3>
+
+  <div class="v-grid">
+    
+    <div class="v-item" data-src="https://drive.google.com/file/d/1XTNe0WgqQZPilc1YIOKOsVgA9p4tIars/view?usp=sharing">
+      <img src="foto/cover7.jpg" alt="Jembatan Gentala">
+      <div class="play-overlay">▶</div>
+      <div class="v-caption">Jembatan Gentala</div>
+    </div>
+
+    <div class="v-item" data-src="https://drive.google.com/file/d/1Kj3oUoe9ODvPLpJsu0B1oLYVMT8PMBEp/view?usp=sharing">
+      <img src="foto/cover8.jpg" alt="Video Pertama">
+      <div class="play-overlay">▶</div>
+      <div class="v-caption">Video Pertama yg Mengambil Hatikuu</div>
+    </div>
+
+    <div class="v-item" data-src="https://drive.google.com/file/d/1uVkEyM_IfcBSF7Bo2uWIG47chJiEt2n8/view?usp=sharing">
+      <img src="foto/cover3.jpg" alt="Anak Unja">
+      <div class="play-overlay">▶</div>
+      <div class="v-caption">Anak Unja Gwehh</div>
+    </div>
+
+    <div class="v-item" data-src="https://drive.google.com/file/d/1UGV5okGrs8E4lVVNJWk6AsdtoTmgItH7/view?usp=sharing">
+      <img src="foto/cover6.jpg" alt="By1 Kimetsu">
+      <div class="play-overlay">▶</div>
+      <div class="v-caption">By1 Kimetsu Kalah truss</div>
+    </div>
+
+    <div class="v-item" data-src="https://drive.google.com/file/d/1dDLfl9xpBOjbnfJa7J3smD7nz9uVoLEX/view?usp=sharing">
+      <img src="foto/cover1.jpg" alt="Martabak India">
+      <div class="play-overlay">▶</div>
+      <div class="v-caption">Mammm Martabak Indiaa</div>
+    </div>
+
+    <div class="v-item" data-src="https://drive.google.com/file/d/1XY0UyzjzcxS6uh655QjVw3llZRNv98ms/view?usp=sharing">
+      <img src="foto/cover2.jpg" alt="Biliard 1">
+      <div class="play-overlay">▶</div>
+      <div class="v-caption">Biliiard 1</div>
+    </div>
+
+    <div class="v-item" data-src="https://drive.google.com/file/d/1uBYr5R09eExm5f2jEsv-cioqh9rOxWAq/view?usp=sharing">
+      <img src="foto/cover4.jpg" alt="Billiard 2">
+      <div class="play-overlay">▶</div>
+      <div class="v-caption">Billiard 2</div>
+    </div>
+
+    <div class="v-item" data-src="https://drive.google.com/file/d/1yoL7jOnDuSKMuRpgQ5eZdYdYFhI1GKxz/view?usp=sharing">
+      <img src="foto/cover5.jpg" alt="Durian Scam">
+      <div class="play-overlay">▶</div>
+      <div class="v-caption">Mammm Duriann Scamm</div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- VIDEO MODAL (besar) -->
+<div id="videoModal" class="modal" aria-hidden="true">
+  <div class="modal-box" role="dialog" aria-modal="true" aria-label="Pemutar video">
+    <button id="videoModalClose" class="navbtn" aria-label="Tutup">✕</button>
+    <div class="modal-grid" style="flex-direction:column;gap:12px;align-items:center;">
+      <video id="modalVideo" controls playsinline preload="metadata" style="max-width:100%;max-height:72vh;background:#000;">
+        <source id="modalVideoSource" src="" type="video/mp4">
+        Browser tidak mendukung pemutar video.
+      </video>
+      <div style="width:100%;display:flex;justify-content:space-between;gap:12px">
+        <button id="prevVideo" class="navbtn" aria-label="Video sebelumnya">◀ Sebelumnya</button>
+        <div style="flex:1;text-align:center;color:var(--muted)">Klik tombol, atau gunakan ← → untuk navigasi</div>
+        <button id="nextVideo" class="navbtn" aria-label="Video berikutnya">Berikutnya ▶</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+    <!-- LONG heartfelt text -->
+    <article class="letter" aria-label="Surat dari hati">
+      <h2>Surat Untukmu</h2>
+      <p>Sayanggg, aku buat ini buat pengingat tentang moment kita bersama. Buka setiap waktu pun bolehh. Kalau kita lagi marahan dan ga saling tegur, tolong ingat dan buka website ini yaa sayanggg. Maafin aku kalau aku ada salah saat lagi marahann, jangan ngambekk lama - lama ya sayangggkuuu.</p>
+      <p>Sekali lagi kalo lagi marah atau ada yang nopii ga senang dari aku ingat moment ini yaa sayanggkuuu, cintakuu, semestaakuu, my little pony kuu, my my lahh yaaa. Setiap ketemu sama sayangg tu rasanya berbeda tau gaa, aku lebih semangatt dan sifat anak - anak aku jadi keluar.</p>
+      <p>Jadi jangan insecure kalo dengan aku ya sayangg, soalnya biar aku aja yg insecure wleee😛. Jangan ngerasa tidak cukup bagi aku yaa sayangg, soalnya dengan kehadiran sayang ajaa aku udah senangg bangett. Makasih yaa sayangggkuuu, telah menjadi penyemangat, dan selalu support akuu.</p>
+      <p>Sayang jangan lupain aku yaa kalau lagi ada musibah atau apapun ituu, soalnyaa aku suka bangett dengerin cerita apapun dari sayangg. Mau itu tentang orang hytam kek, mau itu kakek nenek jungkir balik kek, pokoknya walaupun nopii ga ngerasa penting ceritain aja yaa sayangg.</p>
+      <p>Dengan begitu aku ngerasa kek di libatkan dalam hidup nopii tuu, aku pengenn dilibatkan dalam semua nya tentang nopii, termasuk hal - hal kecil. aku ingin sayangg dikit - dikit ngadu ke akuu, lapor ke akuu, dan izin ke akuuu.</p>
+      <p>Jalan - jalan ke kota jakarta</p>
+      <p>Jangan lupa membeli duku</p>
+      <p>Hati ini terasa hampa</p>
+      <p>tanpa dirimu di sampingkuu</p>
+      <p style="font-weight:700;margin-top:10px;color:var(--accent)">Terima Kasih Telah Hadir di Hidup ku Sayanggg. 💖</p>
+    </article>
+
+    <!-- FLIP PAGES -->
+    <section class="flip-gallery" aria-label="Flip gallery">
+      <h3 style="color:var(--accent);margin:18px 0 8px 0">Flip Foto Untuk Detail</h3>
+      <div id="pagesContainer" class="flip-pages" aria-live="polite"></div>
+      <div class="pager" id="pager" role="navigation" aria-label="Halaman galeri"></div>
+    </section>
+
+    <!-- THEMES -->
+    <section class="themes" aria-label="Tema galeri">
+      <button class="theme-btn" data-theme="nopiii">Nopiii ❤️</button>
+      <button class="theme-btn" data-theme="funny">Berduaaa 😍</button>
+      <button class="theme-btn" data-theme="travel">Budiii 😎</button>
+      <button class="theme-btn" data-theme="moments">Mammm 🤤</button>
+      <button class="theme-btn" data-theme="random">Kucinggg 😻</button>
+      <button class="theme-btn" data-theme="custom">Surpriseee 💀</button>
+    </section>
+
+    <!-- FINAL quick messages & socials -->
+    <section class="final-row" aria-label="Kontak cepat">
+      <div class="quick-msg" role="group" aria-label="Pesan cepat">
+        <button class="btn-q msg" data-text="Sayanggg ヾ(≧▽≦*)o">Sayanggg</button>
+        <button class="btn-q msg" data-text="Kangennn bangettt (┬┬﹏┬┬)">Kangennn</button>
+        <button class="btn-q msg" data-text="Mau pelukkk q(≧▽≦q)">Mau pelukkk</button>
+      </div>
+
+      <div class="social-group" aria-label="Sosial">
+        <a id="waBtn" class="social-btn wa-btn" href="#" target="_blank" rel="noopener" aria-label="Chat WhatsApp">
+          <svg viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M20.52 3.48A11.92 11.92 0 0012 .5C6 0.5 1.1 5.4 1.1 11.4c0 1.98.52 3.9 1.5 5.6L.1 23.5l6.7-2c1.65.92 3.5 1.4 5.3 1.4 6 0 10.9-4.9 10.9-10.9 0-3-1.2-5.8-3.5-7.5zM12 21.1c-1.6 0-3.2-.46-4.6-1.32l-.33-.21-3.98 1.19 1.19-3.88-.22-.36A8.6 8.6 0 013.4 11.4c0-4.72 3.84-8.56 8.56-8.56 2.29 0 4.44.89 6.06 2.5 1.61 1.61 2.5 3.76 2.5 6.06 0 4.72-3.84 8.56-8.56 8.56z"></path><path d="M17.2 14.1c-.26-.13-1.53-.76-1.77-.85-.23-.09-.4-.13-.57.13-.17.26-.66.85-.81 1.03-.15.17-.32.19-.58.06-.26-.13-1.1-.4-2.09-1.29-.77-.67-1.29-1.5-1.44-1.76-.15-.26-.02-.4.11-.53.11-.11.26-.29.39-.43.13-.13.17-.22.26-.37.09-.13.04-.26-.02-.39-.06-.13-.57-1.37-.78-1.87-.2-.49-.41-.42-.57-.42-.15 0-.32-.01-.49-.01-.16 0-.42.06-.64.31-.22.24-.84.82-.84 2 0 1.18.86 2.32.98 2.48.12.17 1.68 2.56 4.07 3.49 2.38.93 2.38.62 2.81.58.42-.04 1.37-.56 1.56-1.10.19-.54.19-1 .13-1.10-.06-.11-.23-.17-.48-.30z"></path></svg>
+          <span>Chat WA</span>
+        </a>
+
+        <a id="instaBtn" class="social-btn insta-btn" href="#" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm0 2a3 3 0 00-3 3v10a3 3 0 003 3h10a3 3 0 003-3V7a3 3 0 00-3-3H7zm5 3.5a4.5 4.5 0 110 9 4.5 4.5 0 010-9zm0 2a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM17.5 6.25a.75.75 0 110 1.5.75.75 0 010-1.5z"></path></svg>
+          <span>Dm IG</span>
+        </a>
+
+        <a id="fbBtn" class="social-btn fb-btn" href="#" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg viewBox="0 0 24 24" fill="white" aria-hidden="true"><path d="M22 12.1C22 6.67 17.52 2.2 12.09 2.2S2.18 6.67 2.18 12.1c0 4.97 3.66 9.08 8.45 9.92v-7.02H8.07v-2.9h2.56V9.52c0-2.53 1.5-3.92 3.79-3.92 1.1 0 2.25.2 2.25.2v2.47h-1.26c-1.24 0-1.62.77-1.62 1.56v1.87h2.77l-.44 2.9h-2.33v7.02c4.79-.84 8.45-4.95 8.45-9.92z"></path></svg>
+          <span>Chat FB</span>
+        </a>
+      </div>
+    </section>
+  </div>
+
+  <!-- Hidden audio element (loop) -->
+  <!-- Pastikan file audio ada di audio/romantic.mp3 atau ubah path di bawah -->
+  <audio id="bgAudio" loop preload="auto">
+    <source src="foto\beabadoobee - Glue Song (Official Music Video).mp3" type="audio/mpeg">
+    Your browser does not support the audio element.
+  </audio>
+
+  <!-- MODAL -->
+  <div id="modal" class="modal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-label="Galeri gambar">
+      <button id="modalClose" class="navbtn" aria-label="Tutup">✕</button>
+      <div class="modal-grid" id="modalGrid"></div>
+      <div class="modal-nav"><button id="prevModal" class="navbtn" aria-label="Sebelumnya">◀</button><button id="nextModal" class="navbtn" aria-label="Berikutnya">▶</button></div>
+    </div>
+  </div>
+
+  <!-- decorations -->
+  <div id="petals" aria-hidden="true"></div>
+  <canvas id="confetti" class="confetti" aria-hidden="true"></canvas>
+  <div id="spark" class="spark" aria-hidden="true">💖</div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
